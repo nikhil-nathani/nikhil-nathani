@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Nikhil 👋</h1>
 <p align="center">
   <b>Head of Technology · Full Stack, Mobile & AI Engineer</b><br>
-  Jakarta, Indonesia (UTC+7) · Open to <b>remote</b> roles and <b>relocation</b>
+  Jakarta, Indonesia (UTC+7)
 </p>
 
 <p align="center">
@@ -39,6 +39,6 @@ I've spent 5+ years building web and mobile products with **React, Next.js, Reac
 
 **AI & automation:** ![Claude](https://img.shields.io/badge/Claude_API-D97757?logo=anthropic&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?logo=openai&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-pgvector-336791) ![Agents](https://img.shields.io/badge/AI_Agents-tool_use-555555)
 
-### 📫 Let's talk
+### 📫 Get in touch
 
-I'm looking for **remote** roles, or **relocation** to Singapore, Malaysia, Australia/NZ, Europe (especially Prague) or the UAE, in full-stack, mobile, AI-integration, automation or fintech engineering. The best way to reach me is **[email](mailto:nikhilnathani022@gmail.com)** or **[LinkedIn](https://www.linkedin.com/in/nikhilnathani/)**.
+I'm happy to talk about AI integration, automation or React and React Native. The best way to reach me is **[email](mailto:nikhilnathani022@gmail.com)** or **[LinkedIn](https://www.linkedin.com/in/nikhilnathani/)**.
