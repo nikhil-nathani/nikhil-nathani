@@ -23,7 +23,7 @@ I've spent 5+ years building web and mobile products with **React, Next.js, Reac
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Kantor**](https://github.com/nikhil-nathani/n8n-ai-automation-playbook) | Side project: n8n + LLM back-office workflows for a Southeast Asian SME. WhatsApp lead intake, IDR invoice extraction, Telegram approvals, self-hosted in queue mode | n8n · Claude · Postgres · Docker |
+| [**Backroom**](https://github.com/nikhil-nathani/n8n-ai-automation-playbook) | Side project: n8n + LLM back office for small businesses. WhatsApp intake, invoice extraction, human approvals, region presets (EU, SG, UAE, AU, ID), self-hosted in queue mode | n8n · Claude · Postgres · Docker |
 | [**checkoutsystem**](https://github.com/nikhil-nathani/checkoutsystem) | Three-step e-commerce checkout with dropshipper support ([live demo](https://nikhil-nathani.github.io/checkoutsystem/)) | React 19 · TypeScript · Vite |
 | [**StackOverflowNextJsFrontEnd**](https://github.com/nikhil-nathani/StackOverflowNextJsFrontEnd) | Front end for a Stack Overflow-style Q&A forum | Next.js 16 · React 19 |
 
