@@ -15,7 +15,7 @@
 I've spent 5+ years building web and mobile products with **React, Next.js, React Native and Node.js**. These days most of my work is **AI integration** (LLM APIs, RAG, agents) and **n8n automation**: getting AI into real business workflows so it saves people time.
 
 - **Head of Technology at PT Dua Surya Dinamika.** I lead a team of 3 developers. We've shipped 4 systems: an ERP/inventory dashboard, a CRM and lead system, a mobile app, and an AI chatbot that answers from company documents (RAG).
-- The n8n and AI automations I built **save the team 40+ hours a week**.
+- The AI automations I built **save the team 40+ hours a week**.
 - Before this I was a front end engineer at **Astra International** and **Selleri**, where a Sentry-driven crash fix cut crashes on budget devices by 30% and a search feature I built drove a 20% increase in sales.
 - I speak English and Bahasa Indonesia fluently, plus some Hindi, Spanish and French.
 
@@ -23,9 +23,11 @@ I've spent 5+ years building web and mobile products with **React, Next.js, Reac
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**rag-knowledge-assistant**](https://github.com/nikhil-nathani/rag-knowledge-assistant) | Chat with your documents. Answers are streamed and cite their sources | Next.js · Postgres/pgvector · Claude |
-| [**n8n-ai-automation-playbook**](https://github.com/nikhil-nathani/n8n-ai-automation-playbook) | Production-style n8n + AI workflows: lead scoring, content repurposing, invoice extraction, support agent | n8n · LLMs · Postgres · Docker |
-| [**polymarket-edge-scanner**](https://github.com/nikhil-nathani/polymarket-edge-scanner) | Read-only Polymarket analytics: trading signals, paper trading, backtests and a dashboard | TypeScript · Next.js · SQLite |
+| [**Kantor**](https://github.com/nikhil-nathani/n8n-ai-automation-playbook) | Side project: n8n + LLM back-office workflows for a Southeast Asian SME. WhatsApp lead intake, IDR invoice extraction, Telegram approvals, self-hosted in queue mode | n8n · Claude · Postgres · Docker |
+| [**checkoutsystem**](https://github.com/nikhil-nathani/checkoutsystem) | Three-step e-commerce checkout with dropshipper support ([live demo](https://nikhil-nathani.github.io/checkoutsystem/)) | React 19 · TypeScript · Vite |
+| [**StackOverflowNextJsFrontEnd**](https://github.com/nikhil-nathani/StackOverflowNextJsFrontEnd) | Front end for a Stack Overflow-style Q&A forum | Next.js 16 · React 19 |
+
+More projects are on the way.
 
 ### Stack
 
