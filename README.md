@@ -24,8 +24,9 @@ I've spent 5+ years building web and mobile products with **React, Next.js, Reac
 | Project | What it is | Stack |
 |---|---|---|
 | [**Backroom**](https://github.com/nikhil-nathani/n8n-ai-automation-playbook) | Side project: n8n + LLM back office for small businesses. WhatsApp intake, invoice extraction, human approvals, region presets (EU, SG, UAE, AU, ID), self-hosted in queue mode | n8n · Claude · Postgres · Docker |
+| [**edgescanner**](https://github.com/nikhil-nathani/polymarket-edge-scanner) | Read-only Polymarket analytics terminal: transparent signals, basket gaps priced with fees and depth, paper trading, pessimistic backtest ([live demo](https://nikhil-nathani.github.io/polymarket-edge-scanner/)) | TypeScript · Next.js · Vitest |
 | [**checkoutsystem**](https://github.com/nikhil-nathani/checkoutsystem) | Three-step e-commerce checkout with dropshipper support ([live demo](https://nikhil-nathani.github.io/checkoutsystem/)) | React 19 · TypeScript · Vite |
-| [**StackOverflowNextJsFrontEnd**](https://github.com/nikhil-nathani/StackOverflowNextJsFrontEnd) | Front end for a Stack Overflow-style Q&A forum | Next.js 16 · React 19 |
+| [**StackOverflowNextJsFrontEnd**](https://github.com/nikhil-nathani/StackOverflowNextJsFrontEnd) | Front end for a Stack Overflow-style Q&A forum, redesigned in 2026 ([live demo](https://nikhil-nathani.github.io/StackOverflowNextJsFrontEnd/)) | Next.js 16 · React 19 |
 
 More projects are on the way.
 
