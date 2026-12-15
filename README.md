@@ -23,6 +23,7 @@ I've spent 5+ years building web and mobile products with **React, Next.js, Reac
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Sourced**](https://github.com/nikhil-nathani/rag-knowledge-assistant) | Multilingual document assistant: ask in your language, get answers cited to the source passage, or a clear refusal ([live demo](https://nikhil-nathani.github.io/rag-knowledge-assistant/)) | Next.js · pgvector · Claude |
 | [**Backroom**](https://github.com/nikhil-nathani/n8n-ai-automation-playbook) | Side project: n8n + LLM back office for small businesses. WhatsApp intake, invoice extraction, human approvals, region presets (EU, SG, UAE, AU, ID), self-hosted in queue mode | n8n · Claude · Postgres · Docker |
 | [**edgescanner**](https://github.com/nikhil-nathani/polymarket-edge-scanner) | Read-only Polymarket analytics terminal: transparent signals, basket gaps priced with fees and depth, paper trading, pessimistic backtest ([live demo](https://nikhil-nathani.github.io/polymarket-edge-scanner/)) | TypeScript · Next.js · Vitest |
 | [**checkoutsystem**](https://github.com/nikhil-nathani/checkoutsystem) | Three-step e-commerce checkout with dropshipper support ([live demo](https://nikhil-nathani.github.io/checkoutsystem/)) | React 19 · TypeScript · Vite |
