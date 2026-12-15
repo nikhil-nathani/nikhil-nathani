@@ -14,7 +14,7 @@
 
 I've spent 5+ years building web and mobile products with **React, Next.js, React Native and Node.js**. These days most of my work is **AI integration** (LLM APIs, RAG, agents) and automation inside the systems my team builds.
 
-- **Head of Technology at PT Dua Surya Dinamika.** I lead a team of 3 developers. We've shipped 4 systems that 20-50 staff use every day: an ERP/inventory dashboard, a CRM and lead system, a mobile app, and an AI chatbot that answers from company documents (RAG). The lead system lifted sales leads by about 50%.
+- **Head of Technology at [PT Dua Surya Dinamika](https://dsdgroup.id)**, which provides wireless in-flight entertainment for Lion Group and Pelita Air (77% of the Indonesian aviation market). I lead a team of 3 developers. We've shipped 4 systems that 20-50 staff use every day: an ERP/inventory dashboard, a CRM and lead system, a mobile app, and an AI chatbot that answers from company documents (RAG). The lead system lifted sales leads by about 50%.
 - Scripts, scheduled jobs and AI features in our ERP and CRM **save the team 40+ hours a week**.
 - Before this I was a front end engineer at **Astra International** and **Selleri**, where a Sentry-driven crash fix cut crashes on budget devices by 30% and a search feature I built drove a 20% increase in sales.
 - I speak English and Bahasa Indonesia fluently, plus some Hindi, Spanish and French.
